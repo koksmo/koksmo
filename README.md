@@ -19,7 +19,7 @@ Based in Agadir, Morocco. Open to suitable international opportunities, relocati
 
 ## Featured learning project
 
-**Hospitality Event Queue** — an original synthetic-data event-driven integration demo exploring RabbitMQ, Docker Compose, a Python API and a separate worker. Source publication in progress; no employer data or production experience is implied.
+[**Hospitality Event Queue**](projects/hospitality-event-queue/) — an original synthetic-data event-driven integration demo exploring RabbitMQ, Docker Compose, a Python API and a separate worker. Includes runnable source, seven passing unit tests, Docker Compose configuration, and example CI definitions. Full Docker integration testing is still pending. No employer data or production experience is implied.
 
 ## Contact
 
