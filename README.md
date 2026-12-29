@@ -1,0 +1,26 @@
+# Mohamed El Aouad
+
+Full-Stack Developer · WordPress Developer · IT & Digital Operations Specialist
+
+Based in Agadir, Morocco. Open to suitable international opportunities, relocation and remote work.
+
+[Portfolio](https://mohamedelaouad.com/) · [LinkedIn](https://www.linkedin.com/in/mohamedelaouad-dev/)
+
+## Technical skills
+
+| Area | Technologies |
+| --- | --- |
+| Web development | PHP, Laravel, JavaScript, HTML, CSS, MySQL, REST APIs |
+| WordPress | Elementor, WooCommerce, custom themes, performance, security |
+| Version control and collaboration | **Git · GitHub · GitLab** |
+| IT and integrations | Microsoft 365, Google Workspace, Zoho CRM, HotelRunner, PMS integrations, DNS, backups |
+| Design and analytics | Figma, Adobe Creative Suite, technical SEO, GA4, Search Console |
+| Personal learning and demo projects | **Docker · Docker Compose · RabbitMQ**, Python, React, Node.js, Django, MongoDB |
+
+## Featured learning project
+
+**Hospitality Event Queue** — an original synthetic-data event-driven integration demo exploring RabbitMQ, Docker Compose, a Python API and a separate worker. Source publication in progress; no employer data or production experience is implied.
+
+## Contact
+
+For professional opportunities: [contact@mohamedelaouad.com](mailto:contact@mohamedelaouad.com).
