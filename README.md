@@ -4,7 +4,7 @@ Full-Stack Developer · WordPress Developer · IT & Digital Operations Specialis
 
 Based in Agadir, Morocco. Open to suitable international opportunities, relocation and remote work.
 
-[Portfolio](https://mohamedelaouad.com/) · [LinkedIn](https://www.linkedin.com/in/mohamedelaouad-dev/)
+[Portfolio](https://mohamedelaouad.com/) · [LinkedIn](https://www.linkedin.com/in/mohamedelaouad-dev/) · [GitLab](https://gitlab.com/koksmo)
 
 ## Technical skills
 
